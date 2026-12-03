@@ -12,3 +12,4 @@ curl https://metrics.sandcorp.co.kr/api/sites/<site-key>/stats  # 한 사이트
 ```
 
 스펙은 GitHub 이슈 #1, 작업 규칙은 `CLAUDE.md`.
+
