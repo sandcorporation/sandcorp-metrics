@@ -25,7 +25,7 @@ concurrency:
 jobs:
   plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     outputs:
       mode: ${{ steps.plan.outputs.mode }}
     steps:
@@ -92,7 +92,7 @@ jobs:
     needs: [plan, test]
     if: always()
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - name: 판정
         env:
